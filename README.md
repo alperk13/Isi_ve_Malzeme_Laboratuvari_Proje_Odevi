@@ -4,7 +4,7 @@
 
 Bu projede, bir malzeme mühendisinin laboratuvar ortamında 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum ve Cam) üzerinde 9 farklı ısıl deneyi yapmasını simüle eden konsol tabanlı bir C programı geliştirilmiştir. Tüm hesaplamalar SI birimleriyle yapılmakta ve her deneyin sonunda "Deney Tutanağı" formatında çıktı üretilmektedir.
 
-##Kullanılan Yöntemler ve Kurallar
+## Kullanılan Yöntemler ve Kurallar
 
 Ödev yönergesinde belirtilen kurallara uygun olarak programda şu yapılar kullanılmıştır:
 
