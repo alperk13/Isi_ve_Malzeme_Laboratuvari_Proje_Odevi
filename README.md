@@ -1,6 +1,6 @@
 # Isi_ve_Malzeme_Laboratuvari_Proje_Odevi
 
-##Proje Hakkında
+## Proje Hakkında
 
 Bu projede, bir malzeme mühendisinin laboratuvar ortamında 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum ve Cam) üzerinde 9 farklı ısıl deneyi yapmasını simüle eden konsol tabanlı bir C programı geliştirilmiştir. Tüm hesaplamalar SI birimleriyle yapılmakta ve her deneyin sonunda "Deney Tutanağı" formatında çıktı üretilmektedir.
 
@@ -25,13 +25,13 @@ Programdaki Deneyler
 8-Isıtıcı Süresi Deneyi                                              
 9-Isıl Denge (Kalorimetre) Deneyi                                    
 
-##Nasıl Çalıştırılır?
+## Nasıl Çalıştırılır?
 Depodaki main.c dosyasını bilgisayarınıza indirin.
 Code::Blocks (veya herhangi bir C IDE'si) üzerinden main.c dosyasını açın.
 Build and Run (F9) tuşuna basarak programı derleyip konsol ekranında çalıştırın.
 Açılışta mühendis adı ve sicil numarasını girdikten sonra menüden 1–9 arası bir deney seçerek hesaplamaları yapabilirsiniz.
 Hazırlayan
 Ad Soyad: Alper Karaatlı
-Öğrenci No: [Öğrenci Numaran]
+Öğrenci No: 26360859077
 Üniversite: Bursa Teknik Üniversitesi
 Bölüm: Bilgisayar Mühendisliği (Algoritmalar ve Programlama)
