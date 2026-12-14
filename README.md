@@ -30,8 +30,10 @@ Depodaki main.c dosyasını bilgisayarınıza indirin.
 Code::Blocks (veya herhangi bir C IDE'si) üzerinden main.c dosyasını açın.
 Build and Run (F9) tuşuna basarak programı derleyip konsol ekranında çalıştırın.
 Açılışta mühendis adı ve sicil numarasını girdikten sonra menüden 1–9 arası bir deney seçerek hesaplamaları yapabilirsiniz.
-Hazırlayan
-Ad Soyad: Alper Karaatlı
-Öğrenci No: 26360859077
-Üniversite: Bursa Teknik Üniversitesi
-Bölüm: Bilgisayar Mühendisliği (Algoritmalar ve Programlama)
+
+
+## Hazırlayan
+Ad Soyad: Alper Karaatlı                                          
+Öğrenci No: 26360859077                                          
+Üniversite: Bursa Teknik Üniversitesi                                          
+Bölüm: Bilgisayar Mühendisliği (Algoritma ve Programlama)                                        
