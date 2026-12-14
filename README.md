@@ -14,7 +14,7 @@ Dinamik Bellek: Her deney fonksiyonunda 8 elemanlı sonuç dizisi malloc ile ayr
 Girdi Doğrulama: Negatif olamayan değerler (kütle, uzunluk, alan, hacim, kalınlık, güç) pozitifDeger fonksiyonu içinde ?: (ternary) operatörü ile mutlak değere çevrilmiş; sıfıra bölme hataları do-while döngüleriyle engellenmiştir.
 Ortak Fonksiyonlar: En yüksek ve en düşük sonucu veren malzemeyi bulmak için enBuyukEnKucuk, tutanak çıktısını düzenlemek için tutanakYaz ve tutanakSonlandir fonksiyonları yazılmıştır.
 
-Programdaki Deneyler
+## Programdaki Deneyler
 1-Isı Miktarı Deneyi                                                                      
 2-Sıcaklık Değişimi Deneyi                                                        
 3-Kütle Ölçüm Deneyi                                                
