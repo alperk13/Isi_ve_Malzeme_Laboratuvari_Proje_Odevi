@@ -520,11 +520,3 @@ void isilDengeDeneyi9(const char **malzemeler, const double *ozgulIsi,
 
     tutanakSonlandir(malzemeler, sonuclar, "C");
 }
-
-
-
-
-
-
-
-
